@@ -17,7 +17,7 @@ Broward's resilience plan lists thousands of flood projects, but cities and drai
 - Work on the benefit-cost analysis behind the applications: flood damages avoided compared with project cost.
 - Coordinate with each city and drainage district: invite them, answer their questions and keep them on track. This included 23 presentations at city commission meetings.
 - Run the program website, the ArcGIS application portal and survey forms, and the project dashboard, all of which I built.
-- Prepared and scheduled the information webinars for applicants.
+- Prepare and schedule the information webinars for applicants.
 
 ## The engineering behind the applications
 The applications are urban water engineering projects. Most of the review is about how water moves through a drainage basin, and whether the project changes that enough to justify the cost.
