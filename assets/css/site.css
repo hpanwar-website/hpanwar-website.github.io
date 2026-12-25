@@ -503,3 +503,8 @@ ol.timeline{list-style:none;margin:36px 0 0;padding:0;max-width:52rem}
 @media (min-width:2700px){
   .hero .photo{object-position:50% 56%}
 }
+
+/* top bar: the logo shares the hero text's left edge; the menu stays at the right edge of the page column */
+@media (min-width:821px){
+  .top .wrap{max-width:none;padding-left:4vw;padding-right:max(clamp(16px,4vw,40px),calc((100% - 70rem)/2 + 40px))}
+}
